@@ -20,7 +20,7 @@ const hourInterval = setInterval(() => {
 let timer2 = 30000
 
 const interval = setInterval(() => {
-    timer2 -= 1
+    timer2 -= 10
     timer.textContent = timer2 / 1000
 
     if (timer2 === 10000) {
@@ -40,7 +40,7 @@ btn.addEventListener("click", () => {
     btn.disabled = true
 
     const interval = setInterval(() => {
-        timer2 -= 1
+        timer2 -= 10
         timer.textContent = timer2 / 1000
 
         if (timer2 === 10) {
